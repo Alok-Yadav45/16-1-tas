@@ -1,0 +1,30 @@
+.navbar{
+  background-color: rgb(41, 35, 29);
+  padding: 20px; 
+  margin-bottom: 50px;
+ 
+}
+.navbar-1 {
+  margin-left: 20px;
+  font-size: 20px;
+  color: rgb(222, 220, 220);
+  
+}
+.navbar-a {
+  margin-left: 20px;
+  font-size: 15px;
+  text-decoration: none;
+  color: rgb(191, 193, 193); 
+}
+.navbar-container {
+  display: flex;
+  align-items: center;
+  
+}
+.footer {
+  max-width: 1200px;
+  margin: 32px auto 0 auto;
+  padding: 16px;
+  color: #888;
+  font-size: 14px;
+}
